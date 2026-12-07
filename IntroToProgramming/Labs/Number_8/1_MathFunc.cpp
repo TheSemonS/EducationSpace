@@ -2,16 +2,17 @@
 #include <cmath>;
 using namespace std;
 
-int function(int a, int b, int c) 
+double function(double a, double b, double c) 
 {
-    float y = atan(sqrt((a + b)/c * c)) - pow(acos((7 + a * a)/9 - b * b),2) + pow(2,sqrt(1 + cos(c)));
+    double y = atan(sqrt((a + b)/c * c)) - pow(acos((7 + a * a)/9 - b * b),2) + pow(2,sqrt(1 + cos(c)));
     return y;
 }
 
 int main()
 {
-    int a, b, c;
+    double a, b, c;
     cout << "Enter three numbers: ";
     cin >> a >> b >> c;
     cout << "Result: " << function(a, b, c) << endl;
+    return 0;
 }
